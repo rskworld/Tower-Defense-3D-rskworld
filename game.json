@@ -1,0 +1,25 @@
+{
+	"id": "tower-defense",
+	"title": "Tower Defense",
+	"description": "Strategic tower defense game with multiple tower types and enemy waves.",
+	"image": "./tower-defense/tower-defense.png",
+	"link": "tower-defense/index.php",
+	"technologies": ["JavaScript", "Canvas", "WebGL"],
+	"difficulty": "Intermediate",
+	"rating": 4,
+	"category": "strategy",
+	"tags": ["Tower Defense", "Resource Management"],
+	"features": [
+		"Multiple Tower Types",
+		"Enemy Wave Progression",
+		"Upgrade System",
+		"Challenging Levels"
+	],
+	"contact": {
+		"support": "help@rskworld.in",
+		"phone": "+91 9330539277",
+		"website": "https://rskworld.in",
+		"business": "help@rskworld.in",
+		"contributing": "Suggestions and improvements are welcome!"
+	}
+}

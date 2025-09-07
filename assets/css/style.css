@@ -1,0 +1,111 @@
+/*
+RSK World – Tower Defense 3D Styles
+For support, licensing, or custom development inquiries: help@rskworld.in • Phone/WhatsApp: +91 9330539277
+Website: RSK World • Business Inquiries: help@rskworld.in
+🤝 Contributing: Suggestions and improvements are welcome!
+*/
+
+:root {
+	--bg: #0e1116;
+	--panel: #151923;
+	--text: #f1f5f9;
+	--muted: #94a3b8;
+	--accent: #22d3ee;
+	--accent-2: #8b5cf6;
+	--danger: #ef4444;
+	--gold: #f59e0b;
+	--elixir: #9333ea;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+	margin: 0;
+	background: radial-gradient(1000px 600px at 20% 10%, #0b1322 0%, var(--bg) 60%);
+	color: var(--text);
+	font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 16px;
+	background: linear-gradient(180deg, rgba(30,41,59,.9), rgba(2,6,23,.6));
+	backdrop-filter: blur(6px);
+	border-bottom: 1px solid rgba(148,163,184,.2);
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+.logo { margin: 0; font-size: 18px; font-weight: 700; color: #fff; }
+.hud { display: flex; gap: 8px; font-weight: 600; flex-wrap: wrap; }
+.pill { padding: 4px 8px; border-radius: 9999px; border: 1px solid rgba(148,163,184,.25); background: rgba(2,6,23,.5); color: #e2e8f0; }
+.pill-gold { border-color: rgba(245,158,11,.4); }
+.pill-elixir { border-color: rgba(147,51,234,.4); }
+.pill-builders { border-color: rgba(148,163,184,.35); }
+.pill-wave { border-color: rgba(34,211,238,.4); }
+
+main { position: relative; }
+#game-container {
+	position: relative;
+	width: 100%;
+	min-height: 560px;
+	height: calc(100vh - 160px);
+	overflow: hidden;
+}
+#game-container canvas { display: block; width: 100% !important; height: 100% !important; }
+
+.controls {
+	position: absolute;
+	top: 64px;
+	left: 16px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	background: rgba(2,6,23,.6);
+	backdrop-filter: blur(6px);
+	padding: 8px 10px;
+	border: 1px solid rgba(148,163,184,.2);
+	border-radius: 8px;
+	z-index: 15;
+	max-width: min(96vw, 980px);
+}
+.control-group { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.btn {
+	background: var(--panel);
+	border: 1px solid rgba(148,163,184,.3);
+	color: #e2e8f0;
+	padding: 6px 10px;
+	border-radius: 6px;
+	cursor: pointer;
+	font-weight: 600;
+}
+.btn:hover { border-color: var(--accent); color: #fff; }
+.btn.primary { background: linear-gradient(90deg, var(--accent), var(--accent-2)); border: none; color: #001219; }
+.btn.active { outline: 2px solid var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 0 0 2px rgba(34,211,238,.2) inset; }
+
+.hint { color: var(--muted); margin-left: 8px; display: none; }
+.hint.show { display: inline; }
+
+.footer {
+	padding: 16px;
+	text-align: center;
+	border-top: 1px solid rgba(148,163,184,.15);
+	background: rgba(2,6,23,.4);
+}
+.footer p { margin: 0; color: var(--muted); }
+.contrib { color: #cbd5e1; }
+
+/* Menu overlay */
+.menu-overlay { position: fixed; inset: 0; background: linear-gradient(180deg, rgba(2,6,23,.8), rgba(2,6,23,.6)); display: none; align-items: center; justify-content: center; z-index: 50; }
+.menu-overlay.show { display: flex; }
+.menu-card { width: min(720px, 92vw); background: rgba(15,23,42,.9); border: 1px solid rgba(148,163,184,.25); border-radius: 12px; padding: 20px; box-shadow: 0 20px 40px rgba(0,0,0,.35); }
+.menu-card h2 { margin: 0 0 6px; }
+.menu-card p { color: var(--muted); }
+.menu-actions { display: flex; gap: 8px; margin-top: 10px; }
+.menu-meta { margin-top: 14px; font-size: 13px; color: var(--muted); }
